@@ -1,0 +1,142 @@
+window.DATA = window.DATA || {};
+window.DATA.khtn = {
+  id: "khtn",
+  name: "Khoa học tự nhiên",
+  short: "KHTN",
+  icon: "🔬",
+  hue: 152,
+  scope: "Đến hết bài 23 – Tổ chức cơ thể đa bào",
+  note: "Đề cương gốc không in đáp án. Đáp án và lời giải dưới đây được soạn theo SGK KHTN 6 – Kết nối tri thức.",
+  theory: [
+    { h: "Chất tinh khiết – Hỗn hợp – Dung dịch", body: "<b>Chất tinh khiết</b> chỉ do <b>một chất</b> tạo nên (nước cất, thuỷ ngân…).<br><b>Hỗn hợp</b> do <b>hai chất trở lên</b> trộn với nhau (không khí, nước mắm, gang…).<br><b>Dung dịch</b> = chất tan + dung môi, là hỗn hợp <b>đồng nhất</b> (nước đường).<br><b>Huyền phù</b>: chất rắn lơ lửng trong lỏng (nước phù sa).<br><b>Nhũ tương</b>: chất lỏng lơ lửng trong lỏng (sữa).<br>Chất rắn tan nhanh hơn khi: <b>nghiền nhỏ – khuấy – đun nóng</b>. Riêng chất khí thì tan <b>ít đi</b> khi nóng." },
+    { h: "Tách chất khỏi hỗn hợp", body: "<b>Lắng – gạn</b>: tách chất rắn không tan, nặng hơn.<br><b>Lọc</b>: tách chất rắn không tan khỏi chất lỏng.<br><b>Cô cạn</b>: tách chất rắn <b>tan</b> khỏi dung dịch (làm muối).<br><b>Chiết</b>: tách hai chất lỏng <b>không tan vào nhau</b> (xăng và nước, dầu và nước)." },
+    { h: "Oxygen – không khí", body: "Oxygen: chất khí <b>không màu, không mùi, không vị</b>, ít tan trong nước; hoá lỏng ở −183 °C, hoá rắn ở −218 °C.<br>Không khí: <b>78 % nitrogen, 21 % oxygen</b>, 1 % còn lại là carbon dioxide, hơi nước, khí hiếm…<br>Muốn dập tắt đám cháy: <b>ngăn oxygen</b>, hạ nhiệt độ, cách li chất cháy." },
+    { h: "Nhiên liệu – nguyên liệu – vật liệu – lương thực, thực phẩm", body: "<b>Nhiên liệu</b>: chất <b>đốt</b> để sinh năng lượng (than, xăng, gas).<br><b>Nguyên liệu</b>: vật chất ban đầu đem <b>chế biến</b> thành sản phẩm (gỗ → giấy, đá vôi → vôi).<br><b>Vật liệu</b>: thứ dùng để <b>chế tạo</b> đồ vật (nhựa, kim loại, thuỷ tinh).<br>4 nhóm chất dinh dưỡng: <b>carbohydrate (đường bột), protein (đạm), lipid (béo), vitamin và chất khoáng</b>." },
+    { h: "Tế bào", body: "<b>Tế bào là đơn vị cơ bản của sự sống.</b><br>3 thành phần chính: <b>màng tế bào – tế bào chất – nhân (hoặc vùng nhân)</b>.<br><b>Nhân sơ</b>: chưa có nhân hoàn chỉnh (vi khuẩn). <b>Nhân thực</b>: đã có nhân hoàn chỉnh (động vật, thực vật, nấm).<br>Tế bào thực vật có thêm <b>thành tế bào, lục lạp, không bào lớn</b>.<br>Phân chia: 1 tế bào qua <i>n</i> lần → <b>2ⁿ</b> tế bào con." },
+    { h: "Cơ thể đơn bào – đa bào", body: "<b>Đơn bào</b>: cơ thể chỉ có 1 tế bào (vi khuẩn, trùng roi, tảo lục, trùng biến hình).<br><b>Đa bào</b>: nhiều tế bào (cây cau, con thỏ, con người).<br>Các cấp tổ chức: <b>Tế bào → Mô → Cơ quan → Hệ cơ quan → Cơ thể</b>." }
+  ],
+  mcq: [
+    { n:1, q:"Khi làm muối từ nước biển, người dân làm muối bằng cách dẫn nước biển vào các ruộng muối. Nước biển bay hơi, người ta thu được muối. Theo em, thời tiết như thế nào sẽ thuận lợi cho nghề làm muối?", o:["Lạnh/rét","Mưa phùn","Sương mù","Nắng nóng, nhiệt độ cao"], a:3, e:"Nắng nóng, nhiệt độ cao làm nước biển bay hơi nhanh, muối kết tinh nhanh hơn." },
+    { n:2, q:"Phát biểu nào sau đây đúng?", o:["Cần cung cấp oxygen để dập tắt đám cháy.","Khí oxygen không tan trong nước, hoá lỏng ở −218 °C, hoá rắn ở −183 °C.","Khí oxygen sinh ra trong quá trình hô hấp của cây xanh.","Ở điều kiện thường, oxygen là chất khí không màu, không mùi, không vị."], a:3, e:"A sai vì phải ngăn oxygen mới dập được lửa. B sai vì oxygen ít tan trong nước và hoá lỏng ở −183 °C, hoá rắn ở −218 °C (bị đảo ngược). C sai vì oxygen sinh ra từ quang hợp, không phải hô hấp." },
+    { n:3, q:"Để tách xăng có lẫn nước, cần sử dụng phương pháp tách chất nào?", o:["Lắng, gạn.","Lọc.","Chiết.","Cô cạn."], a:2, e:"Xăng và nước là hai chất lỏng không tan vào nhau, tách bằng phương pháp chiết (phễu chiết)." },
+    { n:4, q:"Hỗn hợp nào dưới đây tạo thành dung dịch?", o:["Hỗn hợp nước và đường.","Hỗn hợp nước và cát.","Hỗn hợp nước và bột mì.","Hỗn hợp nước và dầu ăn."], a:0, e:"Đường tan hoàn toàn trong nước tạo hỗn hợp đồng nhất → dung dịch. Cát, bột mì tạo huyền phù; dầu ăn tạo nhũ tương." },
+    { n:5, q:"Hòa tan hoàn toàn 5 gam muối ăn vào 50 mL nước. Sau đó, đem cô cạn dung dịch đến khi nước bay hơi hết. Biết rằng trong quá trình cô cạn không có sự thất thoát muối. Khối lượng muối ăn thu được là:", o:["Khoảng 1 gam.","Khoảng 5 gam.","Khoảng 10 gam.","55 gam."], a:1, e:"Cô cạn chỉ làm nước bay hơi, muối không mất đi nên vẫn thu được khoảng 5 gam." },
+    { n:6, q:"Để củi dễ cháy khi đun nấu, người ta KHÔNG dùng biện pháp nào sau đây?", o:["Cung cấp đầy đủ oxygen cho quá trình cháy.","Chẻ nhỏ củi.","Xếp củi chồng lên nhau, càng khít nhau càng tốt.","Phơi củi cho thật khô."], a:2, e:"Xếp củi khít nhau làm không khí (oxygen) không lọt vào được nên củi khó cháy." },
+    { n:7, q:"Vật liệu nào sau đây không thể tái chế?", o:["Thuỷ tinh.","Xi măng.","Thép xây dựng.","Nhựa composite."], a:1, e:"Xi măng sau khi đã đông cứng không thể tái chế; thuỷ tinh, thép, nhựa composite đều tái chế được." },
+    { n:8, q:"Người ta khai thác than đá để cung cấp cho các nhà máy nhiệt điện sản xuất điện. Lúc này, than đá được gọi là:", o:["Vật liệu hoặc nguyên liệu.","Nguyên liệu.","Vật liệu.","Nhiên liệu."], a:3, e:"Than đá được đem đốt để sinh năng lượng nên gọi là nhiên liệu." },
+    { n:9, q:"Loại thức ăn nào sau đây giàu protein nhất?", o:["Thịt, cá, trứng.","Gạo, ngô, khoai.","Rau cải, cà chua.","Dầu ăn, mỡ lợn."], a:0, e:"Thịt, cá, trứng thuộc nhóm giàu chất đạm (protein)." },
+    { n:10, q:"Hỗn hợp nào dưới đây là nhũ tương?", o:["Nước muối.","Coca cola.","Nước phù sa.","Sữa."], a:3, e:"Nhũ tương là hỗn hợp chất lỏng lơ lửng trong chất lỏng khác — sữa là ví dụ điển hình. Nước phù sa là huyền phù." },
+    { n:11, q:"Để sử dụng gas tiết kiệm, hiệu quả người ta sử dụng biện pháp nào sau đây?", o:["Tốt nhất nên để gas ở mức độ lớn nhất.","Tốt nhất nên để gas ở mức độ nhỏ nhất.","Ngăn không cho khí gas tiếp xúc với carbon dioxide.","Tùy nhiệt độ cần thiết để điều chỉnh lượng gas."], a:3, e:"Điều chỉnh lượng gas vừa đủ theo nhu cầu nấu nướng mới vừa tiết kiệm vừa hiệu quả." },
+    { n:12, q:"Quá trình nào dưới đây không làm giảm lượng oxi trong không khí:", o:["Sự cháy của than, củi, bếp ga.","Sự gỉ của các vật dụng bằng sắt.","Sự hô hấp của động vật.","Sự quang hợp của cây xanh."], a:3, e:"Quang hợp lấy carbon dioxide và nhả ra oxygen nên làm tăng lượng oxygen." },
+    { n:13, q:"Vật dụng nào sau đây được xem là thân thiện với môi trường?", o:["Máy tính.","Ống hút làm từ bột gạo.","Túi ni lông.","Pin."], a:1, e:"Ống hút bột gạo tự phân huỷ, không gây ô nhiễm như túi ni lông hay pin." },
+    { n:14, q:"Khi dùng gỗ để sản xuất giấy thì người ta sẽ gọi gỗ là", o:["Vật liệu.","Phế liệu.","Nhiên liệu.","Nguyên liệu."], a:3, e:"Gỗ là vật chất ban đầu được chế biến thành sản phẩm khác (giấy) nên là nguyên liệu." },
+    { n:15, q:"Thức ăn nào dưới đây cung cấp nhiều lipid cho cơ thể?", o:["Bơ, mỡ lợn, dầu thực vật.","Gạo, ngô, khoai lang.","Rau muống, rau cải.","Cam, chuối, xoài."], a:0, e:"Bơ, mỡ, dầu thuộc nhóm giàu chất béo (lipid)." },
+    { n:16, q:"Đơn vị cơ bản của sự sống là", o:["Tế bào.","Mô.","Cơ quan.","Vật chất di truyền."], a:0, e:"Tế bào là đơn vị cấu trúc và chức năng cơ bản của mọi cơ thể sống." },
+    { n:17, q:"Tại sao tế bào được coi là đơn vị cơ bản của các cơ thể sống?", o:["Vì mọi cơ thể sống đều được cấu tạo từ tế bào và một tế bào có thể thực hiện đầy đủ các quá trình sống cơ bản.","Vì tế bào có kích thước nhỏ bé.","Vì tế bào có khả năng sinh sản.","Vì tế bào có mặt ở khắp mọi nơi."], a:0, e:"Tế bào vừa là đơn vị cấu trúc vừa là đơn vị chức năng: thực hiện đầy đủ trao đổi chất, lớn lên, sinh sản, cảm ứng." },
+    { n:18, q:"Các kí hiệu a, b, c trong Hình 1 lần lượt là thành phần nào của tế bào?", img:"assets/khtn-hinh1.png", imgCap:"Hình 1", o:["Thành tế bào - tế bào chất - nhân (vùng nhân).","Màng tế bào - tế bào chất - nhân (vùng nhân).","Tế bào chất - nhân (vùng nhân) - màng tế bào.","Màng tế bào - nhân (vùng nhân) - tế bào chất."], a:1, e:"Nhìn từ ngoài vào trong: a chỉ lớp bao ngoài cùng = màng tế bào; b chỉ phần keo lỏng bên trong = tế bào chất; đường kẻ c đi sâu vào khối tròn lớn = nhân tế bào." },
+    { n:19, q:"Thành phần nào có trong tế bào thực vật mà không có trong tế bào động vật.", o:["Màng tế bào.","Chất tế bào.","Nhân tế bào.","Lục lạp."], a:3, e:"Lục lạp (chứa diệp lục để quang hợp) chỉ có ở tế bào thực vật. Thành tế bào và không bào lớn cũng vậy." },
+    { n:20, q:"Vật chất di truyền nằm ở đâu trong tế bào?", o:["Nằm trong nhân hoặc vùng nhân.","Nằm trong lục lạp.","Đính trên màng tế bào.","Nằm lơ lửng ngoài tế bào chất."], a:0, e:"Tế bào nhân thực chứa vật chất di truyền trong nhân; tế bào nhân sơ chứa trong vùng nhân." },
+    { n:21, q:"Khi quan sát tế bào trứng cá dưới kính hiển vi thì không thể quan sát được thành phần nào sau đây?", o:["Thành tế bào.","Tế bào chất.","Màng tế bào.","Nhân tế bào."], a:0, e:"Trứng cá là tế bào động vật, mà tế bào động vật không có thành tế bào." },
+    { n:22, q:"Dựa vào đặc điểm cấu tạo tế bào có thể chia tế bào thành hai loại là?", o:["Tế bào nhân sơ và tế bào nhân thực.","Tế bào người và tế bào động vật.","Tế bào mới hình thành và tế bào trưởng thành.","Tế bào cơ và tế bào thần kinh."], a:0, e:"Căn cứ vào việc nhân đã hoàn chỉnh hay chưa, chia thành tế bào nhân sơ và tế bào nhân thực." },
+    { n:23, q:"Điểm khác biệt cơ bản giữa tế bào nhân sơ và tế bào nhân thực là?", o:["Tế bào nhân sơ có kích thước nhỏ hơn so với tế bào nhân thực.","Tế bào nhân sơ chưa có nhân hoàn chỉnh, tế bào nhân thực đã có nhân hoàn chỉnh.","Tế bào nhân sơ có thành tế bào, tế bào nhân thực không có thành tế bào.","Tế bào nhân sơ không sinh sản được, tế bào nhân thực có khả năng phân chia."], a:1, e:"Khác biệt cơ bản nằm ở nhân: nhân sơ chưa có màng nhân bao bọc (vùng nhân), nhân thực đã có nhân hoàn chỉnh. Kích thước chỉ là khác biệt kèm theo." },
+    { n:24, q:"Chức năng của màng tế bào là?", o:["Trung tâm điều khiển mọi hoạt động sống của tế bào.","Thực hiện các hoạt động sống (trao đổi chất, chuyển hóa năng lượng…) cho tế bào.","Tham gia vào quá trình trao đổi chất giữa tế bào với môi trường.","Chứa vật chất di truyền."], a:2, e:"Màng tế bào bao bọc và kiểm soát các chất ra vào tế bào. A và D là chức năng của nhân, B là của tế bào chất." },
+    { n:25, q:"Khi quan sát dưới kính hiển vi, các hạt màu xanh trong tế bào chất của tế bào thực vật là bào quan nào?", o:["Nhân","Lục lạp.","Không bào.","Lưới nội chất."], a:1, e:"Lục lạp chứa diệp lục nên có màu xanh lục." },
+    { n:26, q:"Từ 01 tế bào sau khi phân chia liên tiếp một số lần tạo ra 64 tế bào con. Hãy xác định số lần phân chia từ tế bào ban đầu?", o:["Tế bào ban đầu đã phân chia 4 lần.","Tế bào ban đầu đã phân chia 5 lần.","Tế bào ban đầu đã phân chia 6 lần.","Tế bào ban đầu đã phân chia 7 lần."], a:2, e:"2ⁿ = 64 → n = 6. (2→4→8→16→32→64, đúng 6 lần.)" },
+    { n:27, q:"Khi ta bị gãy xương, sau một thời gian điều trị xương liền lại được là do?", o:["Tế bào máu đông lại chữa lành vết thương.","Các tế bào bị tổn thương được thay thế bằng các tế bào mới.","Vi khuẩn có lợi trong cơ thể lấp đầy các vết thương.","Các tế bào tăng lên về kích thước lấp đầy vết thương."], a:1, e:"Nhờ sự phân chia (sinh sản) của tế bào, tế bào mới thay thế tế bào bị tổn thương nên vết thương lành lại." },
+    { n:28, q:"Nhóm sinh vật nào dưới đây là các sinh vật đa bào?", o:["Nấm men, cây bàng, cây cam, cây rêu.","Vi khuẩn, tảo lục, trùng biến hình (amip).","Con cá, con mèo, con vi khuẩn, con người.","Con ếch, con thằn lằn, con thỏ, cây cau."], a:3, e:"A có nấm men là đơn bào; B toàn đơn bào; C có vi khuẩn là đơn bào. Chỉ D gồm toàn sinh vật đa bào." },
+    { n:29, q:"Các cấp tổ chức của cơ thể đa bào là?", o:["Tế bào - mô - cơ quan - hệ cơ quan - cơ thể.","Tế bào - mô - hệ cơ quan - cơ quan - cơ thể","Mô - tế bào - cơ quan - hệ cơ quan - cơ thể","Thành tế bào - tế bào chất - nhân."], a:0, e:"Thứ tự từ nhỏ đến lớn: Tế bào → Mô → Cơ quan → Hệ cơ quan → Cơ thể." },
+    { n:30, q:"Khi sự sinh sản của tế bào trong cơ thể con người không thể kiểm soát được dẫn đến các tế bào sinh sản liên lục sẽ gây ra hậu quả?", o:["Cơ thể sẽ sinh trưởng và phát triển nhanh hơn.","Cơ thể hầu như không bị ảnh hưởng gì.","Các tế bào mất dần khả năng sinh sản.","Tạo thành các khối u, ảnh hưởng đến chức năng bình thường của cơ thể."], a:3, e:"Tế bào phân chia mất kiểm soát sẽ tạo thành khối u (bướu), có thể là ung thư." }
+  ],
+  tfg: [
+    { n:1, intro:"Các phát biểu về tế bào thực vật sau đúng hay sai?", items:[
+      { k:"a", t:"Chưa có nhân hoàn chỉnh.", a:false, e:"Tế bào thực vật là tế bào nhân thực, đã có nhân hoàn chỉnh." },
+      { k:"b", t:"Có nhiều không bào nhỏ, nằm rải rác trong tế bào chất.", a:false, e:"Đó là đặc điểm của tế bào động vật. Tế bào thực vật trưởng thành thường có một không bào lớn ở trung tâm." },
+      { k:"c", t:"Có thành tế bào cứng chắc, được cấu tạo từ cellulose.", a:true, e:"Thành tế bào bằng cellulose giúp cây đứng vững và giữ hình dạng tế bào." },
+      { k:"d", t:"Có lục lạp chứa diệp lục giúp hấp thu năng lượng ánh sáng mặt trời để tổng hợp chất hữu cơ.", a:true, e:"Đây chính là bào quan thực hiện quang hợp." },
+      { k:"e", t:"Tất cả các tế bào thực vật đều có khả năng quang hợp.", a:false, e:"Chỉ những tế bào có lục lạp mới quang hợp được. Tế bào rễ, tế bào thân gỗ… không có lục lạp." },
+      { k:"g", t:"Tất cả các tế bào thực vật đều có khả năng phân chia.", a:false, e:"Chỉ các tế bào ở mô phân sinh (chóp rễ, ngọn thân) mới phân chia; tế bào đã chuyên hoá thì không." }
+    ]},
+    { n:2, intro:"Các nhận định về nhiên liệu, nguyên liệu dưới đây đúng hay sai?", items:[
+      { k:"a", t:"Xăng, dầu dễ cháy nhưng xăng dễ bay hơi và dễ bắt cháy hơn dầu.", a:true, e:"Xăng nhẹ hơn, bay hơi mạnh hơn nên bắt lửa nhanh hơn dầu." },
+      { k:"b", t:"Nhiên liệu sinh học được hình thành từ các hợp chất có nguồn gốc sinh học.", a:true, e:"Ví dụ: xăng sinh học E5, dầu diesel sinh học, biogas." },
+      { k:"c", t:"Nhiên liệu khí có khả năng toả nhiệt thấp, ít gây độc hại cho môi trường.", a:false, e:"Nhiên liệu khí toả nhiệt CAO và ít gây độc hại. Vế “toả nhiệt thấp” làm cả câu sai." },
+      { k:"d", t:"Than đá không phải là nhiên liệu hóa thạch.", a:false, e:"Than đá, dầu mỏ, khí thiên nhiên đều là nhiên liệu hoá thạch." },
+      { k:"e", t:"Mọi nhiên liệu đều có thể tái tạo trong thời gian ngắn.", a:false, e:"Nhiên liệu hoá thạch mất hàng triệu năm mới hình thành, không tái tạo kịp." },
+      { k:"g", t:"Khi đám cháy xăng, dầu, gas… còn bé ta có thể dùng 1 tấm chăn to, dày nhúng nước để dập lửa nhằm ngăn đám cháy tiếp xúc với khí oxygen.", a:true, e:"Chăn ướt vừa cách li oxygen vừa hạ nhiệt độ. Tuyệt đối không dội nước trực tiếp vào xăng dầu." },
+      { k:"h", t:"Quặng hematite được dùng làm nguyên liệu để sản xuất phân lân.", a:false, e:"Hematite là quặng sắt, dùng sản xuất gang thép. Phân lân làm từ quặng apatit, photphorit." },
+      { k:"i", t:"Trong các mỏ dầu chỉ tồn tại dầu mỏ.", a:false, e:"Trong mỏ dầu còn có khí mỏ dầu (khí đồng hành) nằm phía trên lớp dầu." }
+    ]},
+    { n:3, intro:"Nhận định sau đây đúng hay sai khi nói về tổ chức cơ thể đa bào", items:[
+      { k:"a", t:"Mô là tập hợp của một nhóm tế bào gần nhau trong một cơ thể.", a:false, e:"Thiếu điều kiện quan trọng: mô là nhóm tế bào GIỐNG NHAU về hình dạng, cấu tạo và CÙNG thực hiện một chức năng." },
+      { k:"b", t:"Dạ dày cấu tạo gồm nhiều tế bào giống nhau, cùng thực hiện chức năng tiêu hoá.", a:false, e:"Dạ dày là một cơ quan, gồm nhiều loại mô khác nhau (mô cơ, mô biểu bì, mô liên kết, mô thần kinh)." },
+      { k:"c", t:"Cơ quan là đơn vị cấu trúc của cơ thể sống.", a:false, e:"Tế bào mới là đơn vị cấu trúc cơ bản của cơ thể sống." },
+      { k:"d", t:"Não, tuỷ sống, dây thần kinh, hạch thần kinh là các cơ quan thuộc hệ thần kinh.", a:true, e:"Các cơ quan này phối hợp tạo thành hệ thần kinh." },
+      { k:"e", t:"Cơ thể đa bào có cấu tạo từ một loại tế bào.", a:false, e:"Cơ thể đa bào gồm nhiều loại tế bào khác nhau, mỗi loại làm một nhiệm vụ riêng." },
+      { k:"g", t:"Giun đũa sống trong đường ruột của người là sinh vật đa bào.", a:true, e:"Giun đũa là động vật, cơ thể gồm rất nhiều tế bào." },
+      { k:"h", t:"Vi khuẩn E.coli sống trong đường ruột của người là sinh vật đa bào.", a:false, e:"Vi khuẩn E.coli là sinh vật ĐƠN bào, chỉ gồm một tế bào nhân sơ." }
+    ]},
+    { n:4, intro:"Hãy cho biết các phát biểu về các chất sau đây là đúng hay sai.", items:[
+      { k:"a", t:"Bỏ thêm đá lạnh vào thì muối sẽ hoà tan nhanh hơn trong nước.", a:false, e:"Hạ nhiệt độ làm chất rắn tan CHẬM hơn. Muốn tan nhanh phải đun nóng, khuấy, nghiền nhỏ." },
+      { k:"b", t:"Để phân biệt chất tinh khiết và hỗn hợp ta dựa vào số chất tạo nên.", a:true, e:"Một chất → tinh khiết; từ hai chất trở lên → hỗn hợp." },
+      { k:"c", t:"Khi tăng nhiệt độ của nước lên sẽ hoà tan được nhiều khí oxygen hơn.", a:false, e:"Ngược lại: nhiệt độ càng cao thì chất KHÍ tan càng ít. Đó là lí do mùa nóng cá hay nổi lên mặt nước." },
+      { k:"d", t:"Hỗn hợp nước và cồn là dung dịch.", a:true, e:"Cồn tan hoàn toàn trong nước, tạo hỗn hợp đồng nhất." },
+      { k:"e", t:"Quá trình hoà tan chất rắn sẽ diễn ra nhanh hơn khi nghiền nhỏ chất rắn.", a:true, e:"Nghiền nhỏ làm tăng diện tích tiếp xúc với nước." },
+      { k:"g", t:"Nước chanh, gang, thép đều là hỗn hợp.", a:true, e:"Nước chanh gồm nước, đường, acid…; gang và thép là hợp kim của sắt với carbon → đều là hỗn hợp." },
+      { k:"h", t:"Thép không phải là chất tinh khiết.", a:true, e:"Thép là hợp kim (sắt + carbon + nguyên tố khác) nên là hỗn hợp." },
+      { k:"i", t:"Để tách muối ra khỏi nước muối người ta dùng phương pháp lọc.", a:false, e:"Muối đã tan nên lọc không tách được. Phải dùng phương pháp CÔ CẠN." }
+    ]}
+  ],
+  shortAns: [
+    { n:1, q:"Thực hiện đổi các đơn vị sau:", items:[
+      { k:"a", q:"0,5 tấn = ……… kg", a:"500 kg", e:"1 tấn = 1000 kg → 0,5 × 1000 = 500" },
+      { k:"b", q:"70 m = ……… km", a:"0,07 km", e:"1 km = 1000 m → 70 : 1000 = 0,07" },
+      { k:"c", q:"3 giờ 20 phút = ……… phút", a:"200 phút", e:"3 × 60 + 20 = 180 + 20 = 200" },
+      { k:"d", q:"1 lít = ……… cm³", a:"1000 cm³", e:"1 lít = 1 dm³ = 1000 cm³" },
+      { k:"e", q:"0,01 tạ = ……… kg", a:"1 kg", e:"1 tạ = 100 kg → 0,01 × 100 = 1" },
+      { k:"f", q:"300 cm³ = ……… lít", a:"0,3 lít", e:"1000 cm³ = 1 lít → 300 : 1000 = 0,3" },
+      { k:"g", q:"200 dm = ……… m", a:"20 m", e:"1 m = 10 dm → 200 : 10 = 20" },
+      { k:"h", q:"60 giờ = ……… ngày", a:"2,5 ngày", e:"1 ngày = 24 giờ → 60 : 24 = 2,5" }
+    ]},
+    { n:2, q:"Cho các chất: “Bột canh, không khí, nước cất, thuỷ ngân, gang, nước mắm, bột mì, xăng, đá vôi”.", items:[
+      { k:"a", q:"Số hỗn hợp là: ….", a:"6 hỗn hợp", e:"Hỗn hợp: bột canh, không khí, gang, nước mắm, bột mì, xăng. Chất tinh khiết: nước cất, thuỷ ngân, đá vôi (CaCO₃)." },
+      { k:"b", q:"Nước cất có nhiệt độ đông đặc là: ….. °C", a:"0 °C", e:"Nước nguyên chất đông đặc (hoá đá) ở 0 °C." },
+      { k:"c", q:"Khí Nitrogen chiếm … % thể tích không khí.", a:"78 %", e:"Thành phần không khí: 78 % nitrogen, 21 % oxygen, 1 % các khí khác." },
+      { k:"d", q:"Số chất có trạng thái rắn ở nhiệt độ phòng (khoảng 25 °C) là: ….. chất", a:"4 chất", e:"Rắn: bột canh, gang, bột mì, đá vôi. (Lỏng: nước cất, thuỷ ngân, nước mắm, xăng. Khí: không khí.)" },
+      { k:"e", q:"Nước cất có nhiệt độ sôi là: ….. °C", a:"100 °C", e:"Ở áp suất thường, nước nguyên chất sôi ở 100 °C." },
+      { k:"g", q:"Khí Oxygen chiếm ….. % thể tích không khí.", a:"21 %", e:"Oxygen chiếm khoảng 1/5 thể tích không khí." },
+      { k:"h", q:"Số chất tan được trong nước ……. chất", a:"2 chất", e:"Bột canh và nước mắm tan được trong nước. Thuỷ ngân, gang, bột mì, xăng, đá vôi không tan; không khí chỉ tan rất ít; nước cất chính là nước." }
+    ]}
+  ],
+  essay: [
+    { n:1, q:"Trong các vật liệu sau: nhựa, gỗ, thuỷ tinh, kim loại.<br>a) Người ta hay dùng vật liệu nào để làm nồi, xoong nấu thức ăn?<br>b) Tại sao phải chọn vật liệu đó mà không dùng vật liệu khác?",
+      key:"Kim loại",
+      points:["<b>a)</b> Người ta dùng <b>kim loại</b> (nhôm, inox/thép không gỉ) để làm nồi, xoong.","<b>b)</b> Vì kim loại <b>dẫn nhiệt tốt</b> → thức ăn nhanh chín, tiết kiệm nhiên liệu.","Kim loại <b>chịu được nhiệt độ cao</b>, không cháy, không biến dạng khi đun nấu.","Kim loại <b>bền, cứng</b>, khó vỡ, dùng được lâu, dễ cọ rửa.","Các vật liệu khác không dùng được: <b>nhựa</b> dễ chảy, biến dạng và sinh chất độc khi gặp nhiệt; <b>gỗ</b> dẫn nhiệt kém và dễ cháy; <b>thuỷ tinh</b> dẫn nhiệt kém và dễ vỡ khi thay đổi nhiệt độ đột ngột."],
+      mnemonic:"Nhớ 4 chữ: <b>NHIỆT – BỀN – NHANH – SẠCH</b>" },
+    { n:2, q:"Khi dùng kính hiển vi để quan sát một lát mỏng của phần biểu bì củ hành tây, người ta thấy có rất nhiều ô nhỏ xếp liền kề nhau.<br>a) Theo em, những ô nhỏ đó là gì? Vì sao có thể khẳng định chúng là đơn vị cấu tạo cơ bản của củ hành tây?<br>b) Khi mang hành tây từ ngăn đá tủ lạnh ra một thời gian thì thấy củ hành tây mềm nhũn và dễ bị dập nát. Dựa vào cấu tạo tế bào củ hành tây, em hãy giải thích hiện tượng trên và đề xuất cách bảo quản hành tây?",
+      key:"Tế bào",
+      points:["<b>a)</b> Những ô nhỏ đó chính là các <b>tế bào biểu bì hành tây</b>.","Khẳng định chúng là đơn vị cấu tạo cơ bản vì: toàn bộ củ hành đều do những tế bào này xếp liền kề tạo nên; mỗi tế bào đều có đủ <b>màng tế bào, tế bào chất, nhân</b> và tự thực hiện được các hoạt động sống (trao đổi chất, lớn lên, sinh sản).","<b>b)</b> Trong tế bào hành tây có <b>không bào lớn chứa nhiều nước</b>. Để trong ngăn đá, nước trong không bào <b>đóng băng và nở ra</b>, các tinh thể đá chọc <b>rách màng tế bào và thành tế bào</b>.","Khi mang ra ngoài, đá tan, nước chảy ra ngoài tế bào → tế bào mất nước, mất độ cứng nên củ hành <b>mềm nhũn, dễ dập nát</b>.","<b>Cách bảo quản:</b> không để hành tây trong ngăn đá. Nên để nơi <b>khô ráo, thoáng mát, tránh ánh nắng</b>, hoặc để ngăn mát; khi đã bóc vỏ thì bọc kín và dùng sớm."],
+      mnemonic:"Nước đóng băng → <b>nở ra</b> → <b>vỡ tế bào</b> → <b>mềm nhũn</b>" },
+    { n:3, q:"a) Cho biết từ 8 tế bào ban đầu sau khi phân chia 3 lần liên tiếp thì sẽ tạo ra bao nhiêu tế bào con?<br>b) Biết rằng cứ khoảng 20 phút tế bào vi khuẩn E.coli phân chia một lần, tính số vi khuẩn được tạo ra trong 5 giờ từ 1 vi khuẩn E.Coli ban đầu?",
+      key:"64 và 32768",
+      points:["<b>Công thức:</b> số tế bào con = <b>số tế bào ban đầu × 2ⁿ</b> (n là số lần phân chia).","<b>a)</b> n = 3 → 2³ = 8. Số tế bào con = <b>8 × 8 = 64 tế bào</b>.","<b>b)</b> Đổi 5 giờ = 300 phút. Số lần phân chia: n = 300 : 20 = <b>15 lần</b>.","Số vi khuẩn tạo ra = 1 × 2¹⁵ = <b>32 768 vi khuẩn</b>."],
+      mnemonic:"Luôn nhớ: <b>2ⁿ</b> — cứ mỗi lần chia thì gấp đôi" },
+    { n:4, q:"Phân biệt cơ thể đơn bào và cơ thể đa bào? Lấy ví dụ minh họa?",
+      key:"1 tế bào ↔ nhiều tế bào",
+      points:["<b>Cơ thể đơn bào:</b> chỉ được cấu tạo từ <b>một tế bào</b>. Tế bào đó thực hiện <b>tất cả</b> các hoạt động sống. Kích thước rất nhỏ, thường phải quan sát bằng kính hiển vi. Có thể là nhân sơ hoặc nhân thực.","<i>Ví dụ:</i> vi khuẩn E.coli, vi khuẩn lao, trùng roi, trùng biến hình (amip), tảo lục, nấm men.","<b>Cơ thể đa bào:</b> được cấu tạo từ <b>nhiều tế bào</b>, gồm <b>nhiều loại tế bào</b> khác nhau. Mỗi loại tế bào làm một nhiệm vụ riêng, phối hợp với nhau. Tổ chức theo các cấp: tế bào → mô → cơ quan → hệ cơ quan → cơ thể. Đều là tế bào nhân thực.","<i>Ví dụ:</i> cây cau, cây bàng, con ếch, con thỏ, con người."],
+      mnemonic:"Đơn = <b>một mình làm tất</b> · Đa = <b>chia việc theo tổ</b>" },
+    { n:5, q:"So sánh tế bào thực vật và tế bào động vật?",
+      key:"Thành – lục lạp – không bào",
+      table:{ head:["Đặc điểm","Tế bào thực vật","Tế bào động vật"], rows:[
+        ["Màng tế bào","Có","Có"],["Tế bào chất","Có","Có"],["Nhân hoàn chỉnh","Có","Có"],
+        ["Thành tế bào (cellulose)","<b>Có</b>","Không"],["Lục lạp","<b>Có</b>","Không"],
+        ["Không bào","Một không bào <b>lớn</b> ở trung tâm","Nhiều không bào <b>nhỏ</b> hoặc không có"],
+        ["Hình dạng","Cố định, thường có góc cạnh","Không cố định, thường tròn"],
+        ["Cách lấy chất hữu cơ","Tự tổng hợp nhờ quang hợp","Lấy từ thức ăn"] ]},
+      points:["<b>Giống nhau:</b> đều là tế bào <b>nhân thực</b>; đều có <b>màng tế bào, tế bào chất và nhân hoàn chỉnh</b>.","<b>Khác nhau:</b> xem bảng trên — chỉ tế bào thực vật mới có <b>thành tế bào, lục lạp và không bào lớn</b>."],
+      mnemonic:"Thực vật có thêm 3 thứ: <b>THÀNH – LỤC LẠP – KHÔNG BÀO LỚN</b>" },
+    { n:6, q:"Trình bày các cấp độ tổ chức của cơ thể đa bào? Cho ví dụ cụ thể?<br>Em hãy cho biết trong các cấp độ đó, cấp độ nào là đơn vị cơ bản? Giải thích tại sao?",
+      key:"Tế bào → Mô → Cơ quan → Hệ cơ quan → Cơ thể",
+      points:["Cơ thể đa bào được tổ chức theo <b>5 cấp độ</b> từ nhỏ đến lớn:","<b>① Tế bào</b> – đơn vị nhỏ nhất. <i>Ví dụ:</i> tế bào cơ tim, tế bào biểu bì lá.","<b>② Mô</b> – nhóm tế bào giống nhau cùng làm một chức năng. <i>Ví dụ:</i> mô cơ, mô biểu bì, mô dẫn ở lá.","<b>③ Cơ quan</b> – nhiều mô hợp lại. <i>Ví dụ:</i> tim, dạ dày, lá cây, rễ cây.","<b>④ Hệ cơ quan</b> – nhiều cơ quan cùng làm một nhiệm vụ lớn. <i>Ví dụ:</i> hệ tuần hoàn (tim + mạch máu), hệ tiêu hoá, hệ chồi ở cây.","<b>⑤ Cơ thể</b> – tất cả các hệ cơ quan phối hợp. <i>Ví dụ:</i> cơ thể người, cây cà chua.","<b>Cấp độ cơ bản là TẾ BÀO.</b>","<b>Giải thích:</b> vì mọi cơ thể sống đều được cấu tạo từ tế bào (đơn vị <b>cấu trúc</b>), và mọi hoạt động sống của cơ thể đều bắt nguồn từ hoạt động của tế bào (đơn vị <b>chức năng</b>). Không có tế bào thì không có mô, cơ quan hay cơ thể."],
+      mnemonic:"Thuộc câu: <b>“Tế – Mô – Cơ – Hệ – Thể”</b>" }
+  ]
+};
