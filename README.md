@@ -38,11 +38,25 @@ Tổng cộng **278 câu trắc nghiệm / đúng sai** và **39 phần tự lu�
 ## Cấu trúc mã nguồn
 
 ```
-index.html     giao diện và toàn bộ CSS
-app.js         điều hướng, chấm bài, âm thanh, ba trò chơi
-diagrams.js    9 sơ đồ minh hoạ dạng SVG
-data/*.js      nội dung từng môn (câu hỏi, đáp án, lời giải)
-assets/        hình trích từ đề cương
+src/page.html          NGUỒN: giao diện và toàn bộ CSS
+app.js                 điều hướng, chấm bài, âm thanh, ba trò chơi
+diagrams.js            9 sơ đồ minh hoạ dạng SVG
+data/*.js              nội dung từng môn (câu hỏi, đáp án, lời giải)
+assets/                hình trích từ đề cương
+bundle.py              lệnh dựng bản phát hành
+
+index.html             ← SINH RA TỰ ĐỘNG, đừng sửa tay
+on-thi-cung-tom.html   ← SINH RA TỰ ĐỘNG, đừng sửa tay
 ```
 
 Muốn sửa một câu hỏi thì mở file môn tương ứng trong `data/`, không cần động tới phần còn lại.
+
+### Sửa xong phải dựng lại
+
+```
+python bundle.py
+```
+
+`src/page.html` chỉ là **phần thân trang**, không có `doctype`, `<html>`, `<head>`, `<body>` — để dán thẳng lên Claude Artifact, vì Artifact tự bọc khung. GitHub Pages thì phục vụ file thô, nên `bundle.py` phải tự thêm khung đó vào. Thiếu thẻ `viewport` là điện thoại dựng trang ở bề ngang 980px rồi thu nhỏ cả trang lại, chữ bé tí.
+
+Lệnh trên sinh ra hai file và tự kiểm tra lại cả hai trước khi báo OK. Sau đó `git push`, trang tự cập nhật sau khoảng 20 giây.
