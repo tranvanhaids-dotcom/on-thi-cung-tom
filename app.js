@@ -232,7 +232,7 @@ function paneMCQ(el, d) {
           (q.tag ? '<span class="pill">' + esc(q.tag) + "</span>" : "") +
           '<span style="flex:1"></span>' + readBtn(strip(q.q)) + "</div>" +
         '<div class="qtext">' + q.q + "</div>" +
-        (q.img ? '<figure class="qimg"><img src="' + q.img + '" alt="' + esc(q.imgCap || "Hình minh hoạ") + '" loading="lazy">' + (q.imgCap ? "<figcaption>" + esc(q.imgCap) + "</figcaption>" : "") + "</figure>" : "") +
+        (q.img ? '<figure class="qimg"><img src="' + q.img + '" alt="' + esc(q.imgCap || "Hình minh hoạ") + '">' + (q.imgCap ? "<figcaption>" + esc(q.imgCap) + "</figcaption>" : "") + "</figure>" : "") +
         '<div class="opts" id="opts">' + q.o.map(function (o, k) {
           return '<button class="opt" data-k="' + k + '"><span class="k">' + "ABCD"[k] + "</span><span>" + o + "</span></button>";
         }).join("") + "</div>" +
@@ -470,7 +470,7 @@ VIEWS.gChuong = function () {
         '<div class="hud" style="margin-left:auto"><small>Môn</small><span style="font-size:14px">' + d.icon + " " + esc(d.short) + "</span></div>" +
       '</div><div class="timer"><i id="tbar" style="width:100%"></i></div>' +
       '<article class="card q pop"><div class="qtext">' + q.q + "</div>" +
-        (q.img ? '<figure class="qimg"><img src="' + q.img + '" alt="Hình minh hoạ" loading="lazy"></figure>' : "") +
+        (q.img ? '<figure class="qimg"><img src="' + q.img + '" alt="Hình minh hoạ"></figure>' : "") +
         '<div class="opts" id="opts">' + q.o.map(function (o, k) {
           return '<button class="opt" data-k="' + k + '"><span class="k">' + "ABCD"[k] + "</span><span>" + o + "</span></button>";
         }).join("") + '</div><div id="fb"></div></article></div></div>';
