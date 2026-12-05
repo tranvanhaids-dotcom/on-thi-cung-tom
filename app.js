@@ -82,10 +82,12 @@ function readBtn(text) { return '<button class="btn sm" data-speak="' + esc(text
 /* ---------- Điều hướng ---------- */
 var VIEWS = {};
 var gameTimer = null;            // bộ đếm giờ của trò chơi đang chạy
+var gen = 0;                     // mã phiên bản màn hình: đổi màn thì mọi hẹn giờ cũ hết hiệu lực
 function clearGameTimer() { if (gameTimer) { clearInterval(gameTimer); gameTimer = null; } }
 function go(h) { if (location.hash.slice(1) === h) { render(); } else { location.hash = h; } }
 function render() {
   var h = location.hash.slice(1) || "home";
+  gen++;
   clearGameTimer();
   window.scrollTo(0, 0);
   if (window.speechSynthesis) { try { window.speechSynthesis.cancel(); speaking = false; } catch (e) {} }
@@ -160,6 +162,7 @@ VIEWS.home = function () {
 /* ---------- Trang môn học ---------- */
 var tabState = {};
 VIEWS.subject = function (id) {
+  gen++;                         // đổi tab cũng là đổi màn: huỷ hiệu lực các hẹn giờ cũ
   var d = D[id];
   var tabs = [];
   if ((d.theory || []).length) tabs.push({ k: "ly", t: "📘 Lý thuyết" });
@@ -348,6 +351,7 @@ function paneShort(el, d) {
 /* --- Tự luận: thẻ lật --- */
 var esIdx = {};
 function paneEssay(el, d) {
+  var myGen = gen;
   var list = d.essay, i = Math.min(esIdx[d.id] || 0, list.length - 1);
   esIdx[d.id] = i;
   var shown = false;
@@ -390,7 +394,7 @@ function paneEssay(el, d) {
         var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
         if (reduce) { shown = !shown; draw(); return; }
         box.classList.add("turning");
-        setTimeout(function () { shown = !shown; draw(); }, 170);
+        setTimeout(function () { if (myGen !== gen) return; shown = !shown; draw(); }, 170);
       };
     });
     if (box.classList.contains("turning")) box.classList.remove("turning");
@@ -434,11 +438,12 @@ VIEWS.gameHub = function () {
 
 /* --- Game 1: Rung Chuông Vàng --- */
 VIEWS.gChuong = function () {
+  var myGen = ++gen;
   var pool = shuffle(allMCQ()).slice(0, 20), i = 0, score = 0, lives = 3, left = 20, dead = false;
-  function stop() { clearGameTimer(); }
-  function gone() { return dead || !document.getElementById("tbar"); }
+  function stop() { if (myGen === gen) clearGameTimer(); }
+  function gone() { return dead || myGen !== gen; }
   function end(won) {
-    if (dead) return;
+    if (gone()) return;
     dead = true;
     stop();
     play(won ? "win" : "over");
@@ -457,7 +462,7 @@ VIEWS.gChuong = function () {
     if (a) a.onclick = function () { VIEWS.gChuong(); };
   }
   function draw() {
-    if (dead) return;
+    if (gone()) return;
     if (i >= pool.length) return end(true);
     var it = pool[i], d = D[it.s], q = it.q;
     left = 20;
@@ -502,7 +507,7 @@ VIEWS.gChuong = function () {
           (good ? "🎉 Đúng!" : (k < 0 ? "⏰ Hết giờ — đáp án " + "ABCD"[q.a] : "❌ Đáp án đúng: " + "ABCD"[q.a])) + "</span>" + q.e + "</div>";
       }
       setTimeout(function () {
-        if (dead) return;
+        if (gone()) return;
         if (lives <= 0) return end(false);
         i++;
         draw();
@@ -515,6 +520,8 @@ VIEWS.gChuong = function () {
 
 /* --- Game 2: Ghép Đôi Trí Nhớ --- */
 VIEWS.gGhep = function () {
+  var myGen = ++gen;
+  function gone() { return myGen !== gen; }
   var picked = shuffle(PAIRS).slice(0, 8);
   var cards = shuffle(picked.reduce(function (acc, p, idx) {
     acc.push({ id: idx, txt: p.a, term: true });
@@ -523,6 +530,7 @@ VIEWS.gGhep = function () {
   }, []));
   var open = [], found = 0, turns = 0, lock = false;
   function draw() {
+    if (gone()) return;
     app.innerHTML = '<button class="btn sm" data-go="game" style="margin-top:14px">← Thoát</button>' +
       '<div class="gwrap"><div class="ghud">' +
       '<div class="hud"><small>Cặp đã tìm</small>' + found + "/8</div>" +
@@ -561,6 +569,7 @@ VIEWS.gGhep = function () {
     });
   }
   function win() {
+    if (gone()) return;
     play("win");
     var stars = turns <= 12 ? "⭐⭐⭐" : turns <= 18 ? "⭐⭐" : "⭐";
     app.innerHTML = '<button class="btn sm" data-go="home" style="margin-top:14px">← Trang chủ</button>' +
@@ -577,11 +586,12 @@ VIEWS.gGhep = function () {
 
 /* --- Game 3: Đúng Hay Sai Chớp Nhoáng --- */
 VIEWS.gChop = function () {
+  var myGen = ++gen;
   var pool = shuffle(allTF()), i = 0, score = 0, miss = 0, streak = 0, bestStreak = 0, left = 60, over = false;
-  function stop() { clearGameTimer(); }
-  function gone() { return over || !document.getElementById("tbar"); }
+  function stop() { if (myGen === gen) clearGameTimer(); }
+  function gone() { return over || myGen !== gen; }
   function end() {
-    if (over) return;
+    if (gone()) return;
     over = true;
     stop();
     play(score >= 15 ? "win" : "over");
@@ -595,7 +605,7 @@ VIEWS.gChop = function () {
     document.getElementById("again").onclick = function () { VIEWS.gChop(); };
   }
   function draw() {
-    if (over) return;
+    if (gone()) return;
     if (i >= pool.length) { i = 0; pool = shuffle(pool); }
     var it = pool[i], d = D[it.s];
     app.innerHTML = '<div data-hue="' + d.hue + '" style="--hue:' + d.hue + '">' +
@@ -634,7 +644,7 @@ VIEWS.gChop = function () {
     document.getElementById("bS").onclick = function () { pick(false); };
     if (!gameTimer) {
       gameTimer = setInterval(function () {
-        if (!document.getElementById("tbar")) { stop(); over = true; return; }
+        if (gone()) { stop(); return; }
         left -= 0.1;
         var b = document.getElementById("tbar");
         if (b) b.style.width = Math.max(0, left / 60 * 100) + "%";
